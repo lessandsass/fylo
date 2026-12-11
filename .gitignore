@@ -39,8 +39,6 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
-
-/design/
 AGENTS.md
 CLAUDE.md
 preview.jpg
